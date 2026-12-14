@@ -36,14 +36,16 @@ Windows 版，适用于 x86-64（64 位）系统：把 muse.ai 装进桌面应�
 12. 托盘常驻：关闭窗口后常驻系统托盘，随时唤回。/ System tray residency: stays in the system tray after the window is closed and can be brought back at any time.
 13. 中英日语言：界面支持中文、English、日本語。/ Chinese, English and Japanese: the interface is available in Chinese, English and Japanese.
 14. 锁定修复：修复临时锁定相关问题。/ Lock fix: fixes issues related to temporary lock.
+15. 增量更新：只下载变化部分，更新更快。/ Incremental updates: only the changed parts are downloaded, making updates faster.
 
 ## 下载哪个（Windows x86-64 / 64 位）/ Which one should I download? (Windows x86-64 / 64-bit)
 
 以下均为 Windows 版、x86-64（64 位）文件。/ All files below are the Windows edition for x86-64 (64-bit).
 
-1. 安装包（推荐，支持 OTA）：`Muse-1.6.13-setup-x64.exe`，Windows x86-64（64 位）安装包，支持 OTA 在线更新。/ Installer (recommended, OTA supported): `Muse-1.6.13-setup-x64.exe`, the Windows x86-64 (64-bit) installer with OTA update support.
-2. 绿色版（解压运行）：`Muse-1.6.13-win-x64.zip`，Windows x86-64（64 位）绿色版，解压后直接运行，无需安装。/ Portable version (unzip and run): `Muse-1.6.13-win-x64.zip`, the Windows x86-64 (64-bit) portable version; unzip and run it directly, no installation required.
-3. 更新清单：`update.json` 为 OTA 更新清单文件，一般无需手动下载。/ Update manifest: `update.json` is the OTA update manifest and normally does not need to be downloaded manually.
+1. 安装包（推荐，支持 OTA）：`Muse-1.6.14-setup-x64.exe`，Windows x86-64（64 位）安装包，支持 OTA 在线更新。/ Installer (recommended, OTA supported): `Muse-1.6.14-setup-x64.exe`, the Windows x86-64 (64-bit) installer with OTA update support.
+2. 绿色版（解压运行）：`Muse-1.6.14-win-x64.zip`，Windows x86-64（64 位）绿色版，解压后直接运行，无需安装。/ Portable version (unzip and run): `Muse-1.6.14-win-x64.zip`, the Windows x86-64 (64-bit) portable version; unzip and run it directly, no installation required.
+3. 增量更新包：`Muse-1.6.14-app.asar`，一般无需手动下载。/ Incremental update package: `Muse-1.6.14-app.asar`, normally no need to download manually.
+4. 更新清单：`update.json` 为 OTA 更新清单文件，一般无需手动下载。/ Update manifest: `update.json` is the OTA update manifest and normally does not need to be downloaded manually.
 
 请到本仓库的 Releases 页面下载最新版本。/ Download the latest version from this repository's Releases page.
 
