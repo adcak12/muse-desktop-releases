@@ -41,8 +41,8 @@ Windows 版，适用于 x86-64（64 位）系统：把 muse.ai 装进桌面应�
 
 以下均为 Windows 版、x86-64（64 位）文件。/ All files below are the Windows edition for x86-64 (64-bit).
 
-1. 安装包（推荐，支持 OTA）：`Muse-1.6.0-setup-x64.exe`，Windows x86-64（64 位）安装包，支持 OTA 在线更新。/ Installer (recommended, OTA supported): `Muse-1.6.0-setup-x64.exe`, the Windows x86-64 (64-bit) installer with OTA update support.
-2. 绿色版（解压运行）：`Muse-1.6.0-win-x64.zip`，Windows x86-64（64 位）绿色版，解压后直接运行，无需安装。/ Portable version (unzip and run): `Muse-1.6.0-win-x64.zip`, the Windows x86-64 (64-bit) portable version; unzip and run it directly, no installation required.
+1. 安装包（推荐，支持 OTA）：`Muse-1.6.12-setup-x64.exe`，Windows x86-64（64 位）安装包，支持 OTA 在线更新。/ Installer (recommended, OTA supported): `Muse-1.6.12-setup-x64.exe`, the Windows x86-64 (64-bit) installer with OTA update support.
+2. 绿色版（解压运行）：`Muse-1.6.12-win-x64.zip`，Windows x86-64（64 位）绿色版，解压后直接运行，无需安装。/ Portable version (unzip and run): `Muse-1.6.12-win-x64.zip`, the Windows x86-64 (64-bit) portable version; unzip and run it directly, no installation required.
 3. 更新清单：`update.json` 为 OTA 更新清单文件，一般无需手动下载。/ Update manifest: `update.json` is the OTA update manifest and normally does not need to be downloaded manually.
 
 请到本仓库的 Releases 页面下载最新版本。/ Download the latest version from this repository's Releases page.
