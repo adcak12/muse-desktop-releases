@@ -52,3 +52,8 @@ Windows 版，适用于 x86-64（64 位）系统：把 muse.ai 装进桌面应�
 1. 本应用为 Windows 版，适用于 x86-64（64 位）系统。/ This is the Windows edition for x86-64 (64-bit) systems.
 2. 本应用非 Meta 官方产品。/ This app is not an official Meta product.
 3. 使用前需能正常访问 muse.ai。/ You must be able to access muse.ai to use this app.
+
+## 反馈 / Feedback
+
+有意见建议欢迎到 [Issues](https://github.com/adcak12/muse-desktop-releases/issues) 留言。/ Feedback and suggestions are welcome in [Issues](https://github.com/adcak12/muse-desktop-releases/issues).
+
