@@ -1,6 +1,8 @@
-# Muse Desktop for Windows
+# Muse Desktop for Windows（x86-64 / 64 位）
 
-把 muse.ai 装进桌面应用，在 Windows 上以桌面应用方式使用 Muse。/ Bring muse.ai into a desktop app and use Muse as a desktop application on Windows.
+Windows 版，适用于 x86-64（64 位）系统：把 muse.ai 装进桌面应用，在 Windows 上以桌面应用方式使用 Muse。/ Windows edition for x86-64 (64-bit) systems: bring muse.ai into a desktop app and use Muse as a desktop application on Windows.
+
+**平台 / Platform：Windows，x86-64（64 位 / 64-bit）**
 
 本仓库只发布更新包，不公开源码。/ This repository only publishes update packages; the source code is not made public.
 
@@ -33,15 +35,18 @@
 11. 连接修复（强制 TCP）：连接异常时可修复连接并强制使用 TCP。/ Connection repair (forced TCP): repair the connection and force TCP when connectivity fails.
 12. 托盘常驻：关闭窗口后常驻系统托盘，随时唤回。/ System tray residency: stays in the system tray after the window is closed and can be brought back at any time.
 
-## 下载哪个 / Which one should I download?
+## 下载哪个（Windows x86-64 / 64 位）/ Which one should I download? (Windows x86-64 / 64-bit)
 
-1. 安装包（推荐）：`Muse-1.5.9-setup-x64.exe`，支持 OTA 在线更新。/ Installer (recommended): `Muse-1.5.9-setup-x64.exe`, with OTA update support.
-2. 绿色版：`Muse-1.5.9-win-x64.zip`，解压后直接运行，无需安装。/ Portable version: `Muse-1.5.9-win-x64.zip`; unzip and run it directly, no installation required.
+以下均为 Windows 版、x86-64（64 位）文件。/ All files below are the Windows edition for x86-64 (64-bit).
+
+1. 安装包（推荐，支持 OTA）：`Muse-1.5.9-setup-x64.exe`，Windows x86-64（64 位）安装包，支持 OTA 在线更新。/ Installer (recommended, OTA supported): `Muse-1.5.9-setup-x64.exe`, the Windows x86-64 (64-bit) installer with OTA update support.
+2. 绿色版（解压运行）：`Muse-1.5.9-win-x64.zip`，Windows x86-64（64 位）绿色版，解压后直接运行，无需安装。/ Portable version (unzip and run): `Muse-1.5.9-win-x64.zip`, the Windows x86-64 (64-bit) portable version; unzip and run it directly, no installation required.
 3. 更新清单：`update.json` 为 OTA 更新清单文件，一般无需手动下载。/ Update manifest: `update.json` is the OTA update manifest and normally does not need to be downloaded manually.
 
 请到本仓库的 Releases 页面下载最新版本。/ Download the latest version from this repository's Releases page.
 
 ## 说明 / Notes
 
-1. 本应用非 Meta 官方产品。/ This app is not an official Meta product.
-2. 使用前需能正常访问 muse.ai。/ You must be able to access muse.ai to use this app.
+1. 本应用为 Windows 版，适用于 x86-64（64 位）系统。/ This is the Windows edition for x86-64 (64-bit) systems.
+2. 本应用非 Meta 官方产品。/ This app is not an official Meta product.
+3. 使用前需能正常访问 muse.ai。/ You must be able to access muse.ai to use this app.
