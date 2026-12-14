@@ -1,2 +1,33 @@
-# muse-desktop-releases
-Muse Desktop for Windows 更新包发布 / Update packages only, no source code
+# Muse Desktop for Windows
+
+把 muse.ai 装进桌面应用，在 Windows 上以桌面应用方式使用 Muse。/ Bring muse.ai into a desktop app and use Muse as a desktop application on Windows.
+
+本仓库只发布更新包，不公开源码。/ This repository only publishes update packages; the source code is not made public.
+
+## 功能 / Features
+
+1. 多页签：同时打开多个页签，互不干扰。/ Multi-tab: open multiple tabs at the same time without interfering with each other.
+2. 延时徽标：页签实时显示延时（ms），约 3 秒刷新一次；绿色 <150，黄色 150–400，红色 >400。/ Latency badge: each tab shows latency (ms) in real time, refreshed about every 3 seconds; green <150, yellow 150–400, red >400.
+3. 下载侧边栏：在侧边栏集中查看和管理下载。/ Download sidebar: view and manage downloads in a dedicated sidebar.
+4. 框选截图：支持画笔、箭头、矩形、椭圆、文字标注和四档马赛克，可撤销；双击将截图放入剪贴板，输出原尺寸无损 PNG。/ Region screenshot: brush, arrow, rectangle, ellipse, text annotations and four-level mosaic, with undo; double-click to copy the screenshot to the clipboard, exported as an original-size lossless PNG.
+5. 临时锁定：临时锁定应用，离开时保护当前会话。/ Temporary lock: temporarily lock the app to protect the current session while you are away.
+6. 消息时间：显示消息时间，方便回看对话。/ Message timestamps: show message times to make conversations easier to review.
+7. 缓存封顶 200MB：缓存上限为 200 MB，避免无限占用磁盘空间。/ Cache capped at 200 MB: the cache is limited to 200 MB so it does not grow without bound.
+8. 注销：可注销当前账号并退出登录。/ Sign out: sign out of the current account.
+9. 邀请码：支持使用邀请码。/ Invite code: invite codes are supported.
+10. OTA 签名校验：在线更新包会进行签名校验后再安装。/ OTA signature verification: over-the-air update packages are signature-verified before installation.
+11. 连接修复（强制 TCP）：连接异常时可修复连接并强制使用 TCP。/ Connection repair (forced TCP): repair the connection and force TCP when connectivity fails.
+12. 托盘常驻：关闭窗口后常驻系统托盘，随时唤回。/ System tray residency: stays in the system tray after the window is closed and can be brought back at any time.
+
+## 下载哪个 / Which one should I download?
+
+1. 安装包（推荐）：`Muse-1.5.9-setup-x64.exe`，支持 OTA 在线更新。/ Installer (recommended): `Muse-1.5.9-setup-x64.exe`, with OTA update support.
+2. 绿色版：`Muse-1.5.9-win-x64.zip`，解压后直接运行，无需安装。/ Portable version: `Muse-1.5.9-win-x64.zip`; unzip and run it directly, no installation required.
+3. 更新清单：`update.json` 为 OTA 更新清单文件，一般无需手动下载。/ Update manifest: `update.json` is the OTA update manifest and normally does not need to be downloaded manually.
+
+请到本仓库的 Releases 页面下载最新版本。/ Download the latest version from this repository's Releases page.
+
+## 说明 / Notes
+
+1. 本应用非 Meta 官方产品。/ This app is not an official Meta product.
+2. 使用前需能正常访问 muse.ai。/ You must be able to access muse.ai to use this app.
