@@ -4,6 +4,20 @@
 
 本仓库只发布更新包，不公开源码。/ This repository only publishes update packages; the source code is not made public.
 
+## 截图 / Screenshots
+
+1. 主窗口 / Main window
+
+![主窗口 / Main window](images/02-features.png)
+
+2. 下载侧边栏 / Download sidebar
+
+![下载侧边栏 / Download sidebar](images/03-downloads.png)
+
+3. 框选截图标注 / Region screenshot annotation
+
+![框选截图标注 / Region screenshot annotation](images/04-screenshot-annotate.png)
+
 ## 功能 / Features
 
 1. 多页签：同时打开多个页签，互不干扰。/ Multi-tab: open multiple tabs at the same time without interfering with each other.
