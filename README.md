@@ -34,13 +34,15 @@ Windows 版，适用于 x86-64（64 位）系统：把 muse.ai 装进桌面应�
 10. OTA 签名校验：在线更新包会进行签名校验后再安装。/ OTA signature verification: over-the-air update packages are signature-verified before installation.
 11. 连接修复（强制 TCP）：连接异常时可修复连接并强制使用 TCP。/ Connection repair (forced TCP): repair the connection and force TCP when connectivity fails.
 12. 托盘常驻：关闭窗口后常驻系统托盘，随时唤回。/ System tray residency: stays in the system tray after the window is closed and can be brought back at any time.
+13. 中英日语言：界面支持中文、English、日本語。/ Chinese, English and Japanese: the interface is available in Chinese, English and Japanese.
+14. 锁定修复：修复临时锁定相关问题。/ Lock fix: fixes issues related to temporary lock.
 
 ## 下载哪个（Windows x86-64 / 64 位）/ Which one should I download? (Windows x86-64 / 64-bit)
 
 以下均为 Windows 版、x86-64（64 位）文件。/ All files below are the Windows edition for x86-64 (64-bit).
 
-1. 安装包（推荐，支持 OTA）：`Muse-1.5.9-setup-x64.exe`，Windows x86-64（64 位）安装包，支持 OTA 在线更新。/ Installer (recommended, OTA supported): `Muse-1.5.9-setup-x64.exe`, the Windows x86-64 (64-bit) installer with OTA update support.
-2. 绿色版（解压运行）：`Muse-1.5.9-win-x64.zip`，Windows x86-64（64 位）绿色版，解压后直接运行，无需安装。/ Portable version (unzip and run): `Muse-1.5.9-win-x64.zip`, the Windows x86-64 (64-bit) portable version; unzip and run it directly, no installation required.
+1. 安装包（推荐，支持 OTA）：`Muse-1.6.0-setup-x64.exe`，Windows x86-64（64 位）安装包，支持 OTA 在线更新。/ Installer (recommended, OTA supported): `Muse-1.6.0-setup-x64.exe`, the Windows x86-64 (64-bit) installer with OTA update support.
+2. 绿色版（解压运行）：`Muse-1.6.0-win-x64.zip`，Windows x86-64（64 位）绿色版，解压后直接运行，无需安装。/ Portable version (unzip and run): `Muse-1.6.0-win-x64.zip`, the Windows x86-64 (64-bit) portable version; unzip and run it directly, no installation required.
 3. 更新清单：`update.json` 为 OTA 更新清单文件，一般无需手动下载。/ Update manifest: `update.json` is the OTA update manifest and normally does not need to be downloaded manually.
 
 请到本仓库的 Releases 页面下载最新版本。/ Download the latest version from this repository's Releases page.
