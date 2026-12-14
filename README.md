@@ -57,8 +57,9 @@ Windows 版，适用于 x86-64（64 位）系统：把 muse.ai 装进桌面应�
 
 有意见建议欢迎到 [Issues](https://github.com/adcak12/muse-desktop-releases/issues) 留言。/ Feedback and suggestions are welcome in [Issues](https://github.com/adcak12/muse-desktop-releases/issues).
 
-
 ## 支持 / Support
 
-如果你支持我的项目，请填写我的邀请码 `W176OD`。/ If you support this project, please use my invite code `W176OD`.
-
+> [!CAUTION]
+> 🔴 **<span style="color:red">如果你支持我的项目，请填写我的邀请码 `W176OD`，确保我能更新下去的动力，谢谢。</span>**
+>
+> 🔴 **<span style="color:red">If you support this project, please use my invite code `W176OD` to keep me motivated to keep updating. Thank you.</span>**
