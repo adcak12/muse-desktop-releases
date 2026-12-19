@@ -40,14 +40,16 @@ Windows 版，适用于 x86-64（64 位）系统：把 muse.ai 装进桌面应�
 16. 多账号：左侧账号列表，多个账号同时在线互不串号，卡片显示剩余额度和在线状态。/ Multi-account: account list on the left, multiple accounts online at once without mixing, cards show remaining quota and online status.
 17. 深色模式：跟随系统 / 浅色 / 深色可选。/ Dark mode: follow system, light, or dark.
 18. 登录加密导入导出：设密码加密导出登录，换电脑导入免重新登录。/ Encrypted sign-in export/import: export with a password, import on another PC without signing in again.
+19. 账号改名：双击账号卡片名字或点铅笔按钮改名（比如改成助手的名字），额度读取失败可点重试。/ Account rename: double-click an account card name or use the pencil button to rename it (for example to your assistant's name); tap to retry if quota loading fails.
+20. 外观切换修复：深色 / 浅色点选立即生效。/ Appearance fix: dark / light switching now applies immediately.
 
 ## 下载哪个（Windows x86-64 / 64 位）/ Which one should I download? (Windows x86-64 / 64-bit)
 
 以下均为 Windows 版、x86-64（64 位）文件。/ All files below are the Windows edition for x86-64 (64-bit).
 
-1. 安装包（推荐，支持 OTA）：`Muse-1.6.20-setup-x64.exe`，Windows x86-64（64 位）安装包，支持 OTA 在线更新。/ Installer (recommended, OTA supported): `Muse-1.6.20-setup-x64.exe`, the Windows x86-64 (64-bit) installer with OTA update support.
-2. 绿色版（解压运行）：`Muse-1.6.20-win-x64.zip`，Windows x86-64（64 位）绿色版，解压后直接运行，无需安装。/ Portable version (unzip and run): `Muse-1.6.20-win-x64.zip`, the Windows x86-64 (64-bit) portable version; unzip and run it directly, no installation required.
-3. 增量更新包：`Muse-1.6.20-app.asar`，一般无需手动下载。/ Incremental update package: `Muse-1.6.20-app.asar`, normally no need to download manually.
+1. 安装包（推荐，支持 OTA）：`Muse-1.6.21-setup-x64.exe`，Windows x86-64（64 位）安装包，支持 OTA 在线更新。/ Installer (recommended, OTA supported): `Muse-1.6.21-setup-x64.exe`, the Windows x86-64 (64-bit) installer with OTA update support.
+2. 绿色版（解压运行）：`Muse-1.6.21-win-x64.zip`，Windows x86-64（64 位）绿色版，解压后直接运行，无需安装。/ Portable version (unzip and run): `Muse-1.6.21-win-x64.zip`, the Windows x86-64 (64-bit) portable version; unzip and run it directly, no installation required.
+3. 增量更新包：`Muse-1.6.21-app.asar`，一般无需手动下载。/ Incremental update package: `Muse-1.6.21-app.asar`, normally no need to download manually.
 4. 更新清单：`update.json` 为 OTA 更新清单文件，一般无需手动下载。/ Update manifest: `update.json` is the OTA update manifest and normally does not need to be downloaded manually.
 
 请到本仓库的 Releases 页面下载最新版本。/ Download the latest version from this repository's Releases page.
